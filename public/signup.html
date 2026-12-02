@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cortex - Signup</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <h1>CORTEX</h1>
+    <p>Create your account</p>
+
+    <input id="email" type="email" placeholder="Email">
+
+    <input id="password" type="password"
+           placeholder="Password">
+
+    <button onclick="signup()">Create Account</button>
+
+    <p>Already registered?
+        <a href="login.html">Login</a>
+    </p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/signup.js"></script>
+
+</body>
+</html>
