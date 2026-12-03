@@ -1,10 +1,12 @@
 {
-  "name": "my-chatbot",
+  "name": "cortex-chatbot",
   "version": "1.0.0",
-  "description": "",
+  "description": "Cortex AI chatbot for web, Android, and Windows",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "windows:dev": "electron windows-app",
+    "windows:build": "electron-builder --projectDir windows-app --win nsis --x64"
   },
   "keywords": [],
   "author": "",
@@ -22,5 +24,9 @@
     "fluent-ffmpeg": "^2.1.3",
     "multer": "^2.2.0",
     "openai": "^7.4.0"
+  },
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0"
   }
 }

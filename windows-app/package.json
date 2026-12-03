@@ -1,0 +1,48 @@
+{
+  "name": "cortex-desktop",
+  "productName": "Cortex",
+  "version": "1.0.0",
+  "description": "Cortex AI chatbot for Windows",
+  "main": "main.cjs",
+  "private": true,
+  "author": "Cortex",
+  "license": "ISC",
+  "scripts": {
+    "dev": "electron .",
+    "build": "electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "com.vijays.cortex.desktop",
+    "productName": "Cortex",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!dist/**/*"
+    ],
+    "win": {
+      "icon": "assets/cortex.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Cortex"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.6.0",
+    "electron-builder": "^26.18.0"
+  }
+}
