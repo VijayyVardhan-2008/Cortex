@@ -1,4 +1,5 @@
 # Cortex
+Meet Cortex, your AI assistant—built by Vijay
 
 Cortex is an AI chatbot with a responsive web app and a native Android app. It supports Google and email sign-in through Supabase, keeps chat history for signed-in users, and can connect to several AI providers.
 made by Vijay
