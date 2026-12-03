@@ -4,7 +4,6 @@ Meet Cortex, your AI assistant—built by Vijay
 Cortex is an AI chatbot with a responsive web app and a native Android app. It supports Google and email sign-in through Supabase, keeps chat history for signed-in users, and can connect to several AI providers.
 made by Vijay
 **Live web app:** [cortex-chatbot.onrender.com](https://cortex-chatbot.onrender.com)  
-**Android app source:** [android-app](./android-app)
 
 ## Features
 
