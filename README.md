@@ -1,7 +1,7 @@
 # Cortex
 
 Cortex is an AI chatbot with a responsive web app and a native Android app. It supports Google and email sign-in through Supabase, keeps chat history for signed-in users, and can connect to several AI providers.
-
+made by Vijay
 **Live web app:** [cortex-chatbot.onrender.com](https://cortex-chatbot.onrender.com)  
 **Android app source:** [android-app](./android-app)
 
@@ -15,84 +15,4 @@ Cortex is an AI chatbot with a responsive web app and a native Android app. It s
 - Optional voice features through ElevenLabs
 - Native Android app built with Kotlin and Jetpack Compose
 
-## Run the web app locally
-
-You’ll need Node.js and npm installed.
-
-1. Clone this repository and open its folder.
-2. Install the dependencies:
-
-   ```bash
-   npm install
-   ```
-
-3. Create a `.env` file in the project root and add the settings you plan to use:
-
-   ```env
-   PORT=3000
-
-   NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
-   NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your-supabase-publishable-key
-
-   REQUESTY_API_KEY=your-requesty-key
-   REQUESTY_MODEL=your-approved-requesty-model-id
-
-   # Optional providers
-   GROQ_API_KEY=your-groq-key
-   OPENROUTER_API_KEY=your-openrouter-key
-
-   # Optional voice features
-   ELEVENLABS_API_KEY=your-elevenlabs-key
-   ELEVENLABS_VOICE_ID=your-elevenlabs-voice-id
-   ```
-
-   Add credentials only for services you use. Requesty needs both an API key and a model ID that is available to your account.
-
-4. Start the server:
-
-   ```bash
-   npm start
-   ```
-
-5. Open [http://localhost:3000](http://localhost:3000).
-
-The server reads its port from `PORT`; hosting services such as Render set this value for you.
-
-## Supabase sign-in setup
-
-In your Supabase project:
-
-1. Enable Google under **Authentication → Sign In / Providers** and configure its Google OAuth credentials.
-2. Add your local and deployed site URLs under **Authentication → URL Configuration**.
-3. Add the Android redirect pattern `com.vijays.cortex://**` under **Additional Redirect URLs** if you use the Android app.
-
-Use the Supabase OAuth callback URL shown in your Supabase provider settings when configuring Google Cloud. The Android-specific setup is documented in [android-app/README.md](./android-app/README.md).
-
-## Deploy on Render
-
-Create a **Web Service** from this repository. Use:
-
-- **Build command:** `npm install`
-- **Start command:** `npm start`
-
-Add the environment variables your chosen services require in the Render service’s **Environment** settings. Also add the deployed site URL to Supabase’s allowed redirect URLs. Keep API secrets in Render’s environment settings; never put them in browser code or commit them to GitHub.
-
-## Android app
-
-Open the `android-app` folder in Android Studio, sync Gradle, and run the `app` configuration on an emulator or Android phone. The Android project has its own setup notes, including Google sign-in and password reset redirects:
-
-[Read the Android app guide](./android-app/README.md)
-
-## Keep credentials private
-
-- Do not commit `.env`, API keys, OAuth client secrets, or service-role keys.
-- The Supabase publishable key is intended for client use; protect user data with correct Supabase authentication and database policies.
-- If a secret is accidentally shared, revoke it in that provider’s dashboard and create a replacement.
-
-## Project layout
-
-- `server.js` — Express server and AI provider endpoints
-- `public/` — web app files
-- `android-app/` — native Android app source and Gradle project
-- `package.json` — web server dependencies and start command
 
