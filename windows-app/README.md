@@ -4,33 +4,6 @@ Cortex for Windows is an installable desktop app for Windows 10 and 11. It opens
 
 An internet connection is needed to sign in and chat. This desktop app does not contain API keys.
 
-## Run from source
-
-From the project root, install the dependencies and start the desktop app:
-
-```powershell
-npm install
-npm run windows:dev
-```
-
-By default it opens `https://cortex-chatbot.onrender.com/`. To use a local server, start the web server separately, then run:
-
-```powershell
-$env:CORTEX_WEB_URL = "http://localhost:3000/"
-npm run windows:dev
-```
-
-## Build the Windows installer
-
-On a Windows computer, run:
-
-```powershell
-npm install
-npm run windows:build
-```
-
-The installer will be created in `windows-app/dist/`. It creates a Start Menu shortcut and a desktop shortcut. You can choose the install location during setup.
-
 ## Sign-in
 
 Google sign-in and password reset use the existing Cortex/Supabase configuration. OAuth pages open inside the app so the sign-in can return to Cortex. Regular external links open in your default browser.
