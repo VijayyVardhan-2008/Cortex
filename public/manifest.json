@@ -1,0 +1,15 @@
+{
+  "name": "Cortex - Your AI Assistant",
+  "short_name": "Cortex",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#171225",
+  "icons": [
+    {
+      "src": "/cortex.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

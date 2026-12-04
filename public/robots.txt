@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cortex-chatbot.onrender.com/sitemap.xml
