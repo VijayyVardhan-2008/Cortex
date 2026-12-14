@@ -14,7 +14,7 @@ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 REPO_DIR="$(cd -- "$SCRIPT_DIR/.." && pwd)"
 APP_DEB="$(realpath "$1")"
 WALLPAPER="$SCRIPT_DIR/assets/cortex-wallpaper.png"
-ICON="$REPO_DIR/windows-app/assets/cortex.png"
+ICON="$SCRIPT_DIR/assets/cortex.png"
 
 if ! command -v apt-get >/dev/null 2>&1; then
   echo "This preview setup is for Kubuntu or another Ubuntu-based KDE Plasma desktop."
