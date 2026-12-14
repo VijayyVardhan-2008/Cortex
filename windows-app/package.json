@@ -2,15 +2,14 @@
   "name": "cortex-desktop",
   "productName": "Cortex",
   "version": "1.0.0",
-  "description": "Cortex AI chatbot desktop app for Windows and Linux",
+  "description": "Cortex AI chatbot for Windows",
   "main": "main.cjs",
   "private": true,
   "author": "Cortex",
   "license": "ISC",
   "scripts": {
     "dev": "electron .",
-    "build": "electron-builder --win nsis --x64",
-    "build:linux": "electron-builder --linux deb --x64"
+    "build": "electron-builder --win nsis --x64"
   },
   "build": {
     "appId": "com.vijays.cortex.desktop",
@@ -40,21 +39,6 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "Cortex"
-    },
-    "linux": {
-      "icon": "assets/cortex.png",
-      "executableName": "cortex",
-      "category": "Network",
-      "target": [
-        {
-          "target": "deb",
-          "arch": [
-            "x64"
-          ]
-        }
-      ],
-      "synopsis": "Cortex AI assistant",
-      "description": "Chat with Cortex, your AI assistant."
     }
   },
   "devDependencies": {

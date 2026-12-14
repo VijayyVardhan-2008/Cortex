@@ -13,8 +13,3 @@ Meet Cortex, your AI assistant built by Vijay. Cortex is available as a responsi
 - Optional voice features through ElevenLabs
 - Native Android app built with Kotlin and Jetpack Compose
 - Windows desktop app with its own Cortex window, app icon, and installer
-
-
-## Cortex OS Preview
-
-A full KDE Plasma desktop preview based on Kubuntu, with Cortex branding and a native Cortex app. Start with the [Cortex OS VirtualBox guide](./cortex-os/README.md).

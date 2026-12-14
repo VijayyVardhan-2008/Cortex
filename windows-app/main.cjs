@@ -70,7 +70,7 @@ function createWindow() {
     backgroundColor: "#101018",
     show: false,
     autoHideMenuBar: true,
-    icon: path.join(__dirname, "assets", process.platform === "win32" ? "cortex.ico" : "cortex.png"),
+    icon: path.join(__dirname, "assets", "cortex.ico"),
     webPreferences: {
       contextIsolation: true,
       nodeIntegration: false,
